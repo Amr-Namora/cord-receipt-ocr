@@ -39,7 +39,7 @@ receipt image -> OCR (words + boxes) -> reading order -> LayoutLMv3 (label each 
 
 5 test receipts have no total price in the ground truth. Of the 63 failures, 40 come from OCR misreads and 23 from the rule picking the wrong number.
 
-![OCR failure example](figures/failure_example.png)
+![OCR failure example](notebooks/figures/failure_example.png)
 
 LayoutLMv3 results: coming soon.
 
