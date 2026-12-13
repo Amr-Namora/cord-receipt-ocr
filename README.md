@@ -16,8 +16,8 @@ OCR reads the characters on a receipt but does not know what they mean (is `45,5
 - 29 classes in 4 groups: `menu`, `sub_total`, `total`, `void_menu`
 - Very imbalanced: some classes have only a handful of examples, and 5 classes never appear in the test split
 
-![Class distribution](figures/class_distribution.png)
-![Sample receipt with labeled boxes](figures/sample_0.png)
+![Class distribution](notebooks/figures/class_distribution.png)
+![Sample receipt with labeled boxes](notebooks/figures/sample_0.png)
 
 ## Approach
 
@@ -46,9 +46,9 @@ LayoutLMv3 results: coming soon.
 ## Repo structure
 
 ```
-notebooks/   data exploration, baseline OCR, feasibility test
-figures/     plots and example images
-outputs/     saved EasyOCR results for the test split
+notebooks/            data exploration, baseline OCR, feasibility test
+notebooks/figures/    plots and example images
+notebooks/outputs/    saved EasyOCR results for the test split
 ```
 
 ## How to run
